@@ -46,6 +46,8 @@ Traditional distributed routing protocols (**OSPF**, **IS-IS**, **static ECMP**)
 * **Sub-15ms Self-Healing Failover** (`13.8 ms`) using surgical port-scoped invalidation that preserves Priority 0/5 rules.
 * **< 0.5 ms CPU Decision Latency** with **Priority 50 Hardware Drop Quarantine** against Packet-In DDoS floods and ARP spoofing.
 
+> **Academic Documentation:** Download the complete MAKAUT / STCET 7th-Semester Synopsis (with numbered Equations `(1)`–`(6)` and formal `List of Abbreviations`) in [`docs/FINAL_SYNOPSIS.pdf`](docs/FINAL_SYNOPSIS.pdf).
+
 ---
 
 ## 🎯 The 4 Real-World Problems Solved
@@ -238,9 +240,9 @@ dynamic-routing-sdn/
 │   └── logs/                              # Live state JSON, topology metadata & benchmark CSVs
 │
 ├── docs/                                  # Formal Academic Documentation
+│   ├── FINAL_SYNOPSIS.pdf                 # Final STCET/MAKAUT 7th-Sem Synopsis (Eq. 1-6 + Abbreviations)
 │   ├── AR_SDN_7th_Sem_Project_Synopsis.pdf
-│   ├── LITERATURE_REVIEW_AND_PROPOSAL.md
-│   └── build_synopsis_pdf.py (in scripts/)
+│   └── LITERATURE_REVIEW_AND_PROPOSAL.md
 │
 └── scripts/                               # Automation Executables (LF Enforced)
     ├── run_controller.sh                  # Starts 4-Pillar SON + SOM-RL Ryu controller (:6653)
